@@ -405,3 +405,47 @@ html body footer,html body footer.wrap,html body footer .wrap{background:#EEE9E1
     background-color: #756044 !important;
     border-color: #756044 !important;
 }
+
+
+/* スマホ版の三本線メニュー */
+
+@media (max-width: 800px) {
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 44px;
+        height: 44px;
+        padding: 8px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .menu span {
+        display: block;
+        width: 26px;
+        height: 2px;
+        background: #8b7353;
+        border-radius: 2px;
+        transition: transform 0.3s, opacity 0.3s;
+    }
+
+    /* メニューを開いたときは×にする */
+
+    .menu[aria-expanded="true"] span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu[aria-expanded="true"] span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu[aria-expanded="true"] span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+}
