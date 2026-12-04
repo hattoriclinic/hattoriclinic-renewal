@@ -565,3 +565,27 @@ html body footer,html body footer.wrap,html body footer .wrap{background:#EEE9E1
     background: #756044;
     color: #ffffff;
 }
+
+
+/* ご予約についての注意事項 */
+
+.booking-notice {
+    background: #f2efeb;
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin-top: 20px;
+}
+
+.booking-notice h4 {
+    color: #8b7353;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0 0 8px;
+}
+
+.booking-notice p {
+    color: #534738;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
