@@ -147,3 +147,182 @@ html body footer, html body footer.wrap, html body footer .wrap{background:#D8C9
 @media(max-width:780px){.slider-content{padding-bottom:30px}}
 
 html body footer,html body footer.wrap,html body footer .wrap{background:#EEE9E1!important;color:#534738!important;border-top:1px solid #D9CDBB;}html body footer strong,html body footer p,html body footer small{color:#534738!important;}html body footer a{color:#756044!important;}html body footer{padding:30px 26px 60px;}html body footer .inner{max-width:1120px;}html body footer p{margin:9px 0;}@media(max-width:800px){html body footer{padding-bottom:85px;}}
+
+
+
+/* ==================================
+   診療時間・予約案内
+================================== */
+
+.hours-reserve-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 45px;
+    align-items: start;
+    padding-top: 65px;
+    padding-bottom: 45px;
+}
+
+.hours-panel,
+.reserve-panel {
+    min-width: 0;
+}
+
+.hours-panel .hours-table {
+    width: 100%;
+}
+
+.reserve-panel > p {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.reserve-panel .booking-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 18px 0 0;
+}
+
+.reserve-panel .booking-option {
+    padding: 20px 12px;
+    background: #ffffff;
+    border: 1px solid #e5ded4;
+    border-radius: 6px;
+}
+
+.reserve-panel .booking-option h3 {
+    font-size: 17px;
+}
+
+.reserve-panel .booking-option p {
+    font-size: 12px;
+}
+
+.reserve-panel .booking-option .btn {
+    width: 100%;
+    padding: 11px 8px;
+    font-size: 13px;
+}
+
+/* LINE予約カレンダー */
+
+.booking-calendar-area {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 760px;
+    min-width: 0;
+    margin: 0 auto;
+}
+
+.booking-calendar-area .line-details {
+    width: 100%;
+    margin: 0;
+}
+
+.booking-calendar-area .card {
+    min-width: 0;
+}
+
+
+/* ==================================
+   アクセス
+================================== */
+
+.access-section {
+    background: #f2efeb;
+}
+
+.access-section .wrap {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.access-section .access-wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 40px;
+    align-items: center;
+}
+
+.access-section iframe {
+    display: block;
+    width: 100%;
+    height: 280px;
+    border: none;
+    border-radius: 6px;
+}
+
+.access-section .access-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.access-section .access-item {
+    display: grid;
+    grid-template-columns: 75px minmax(0, 1fr);
+    gap: 15px;
+    padding: 16px 0;
+    border-bottom: 1px solid #d8cfc2;
+}
+
+.access-section .access-item:last-child {
+    border-bottom: none;
+}
+
+.access-section .access-item span {
+    font-size: 14px;
+    font-weight: bold;
+    color: #8b7353;
+}
+
+.access-section .access-item p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+
+/* ==================================
+   スマートフォン対応
+================================== */
+
+@media (max-width: 800px) {
+
+    .hours-reserve-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding-top: 40px;
+        padding-bottom: 35px;
+    }
+
+    .reserve-panel .booking-options {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .access-section .access-wrap {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .access-section iframe {
+        height: 250px;
+    }
+
+    .access-section .wrap {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .reserve-panel .booking-options {
+        grid-template-columns: 1fr;
+    }
+
+}
+
