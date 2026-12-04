@@ -1,6 +1,14 @@
 
 
-document.querySelector('#phone-book').onclick=()=>{if(PHONE_NUMBER)location.href='tel:'+PHONE_NUMBER;else document.querySelector('#phone-status').textContent='試作のため電話番号はまだ設定されていません。'};
+const phoneBook = document.querySelector('#phone-book');
+
+if (phoneBook) {
+    phoneBook.onclick = () => {
+        if (PHONE_NUMBER) {
+            location.href = 'tel:' + PHONE_NUMBER;
+        }
+    };
+}
 const form=document.querySelector('#form'),status=document.querySelector('#status'),cal=document.querySelector('#calendar'),chosen=document.querySelector('#chosen-dates');
 const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const [yy,mm]=today().split('-').map(Number);let year=yy,month=mm-1;let picks=[];const pad=n=>String(n).padStart(2,'0');
