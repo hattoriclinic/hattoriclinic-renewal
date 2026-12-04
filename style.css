@@ -595,99 +595,48 @@ html body footer,html body footer.wrap,html body footer .wrap{background:#EEE9E1
    予約案内のレイアウト変更
 ================================== */
 
-.reservation-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 25px;
-}
 
-/* 電話予約とLINE予約を横並び */
+/* ==================================
+   診療時間
+================================== */
 
-.reserve-panel .booking-options {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-}
-
-.reserve-panel .booking-option {
-    padding: 20px;
-}
-
-/* カレンダーを横幅いっぱいに */
-
-.booking-calendar-area {
+.hours-reserve-layout {
+    display: block;
     width: 100%;
-    max-width: none;
-    margin: 0;
+    padding-top: 40px;
+    padding-bottom: 20px;
 }
 
-/* 予約フォーム内を左右に分ける */
-
-.booking-form-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-    gap: 35px;
-    align-items: start;
-}
-
-.booking-form-info,
-.booking-form-dates {
+.hours-panel {
+    width: 100%;
     min-width: 0;
-}
-
-/* ご予約について */
-
-.booking-notice {
-    background: #f2efeb;
-    border-radius: 6px;
-    padding: 18px;
-    margin-top: 25px;
-}
-
-/* LINE送信ボタン */
-
-.booking-calendar-area .actions {
-    margin-top: 25px;
-    text-align: center;
-}
-
-.booking-calendar-area .actions .btn {
-    width: 100%;
-    max-width: 420px;
-}
-
-/* スマートフォン対応 */
-
-@media (max-width: 800px) {
-
-    .booking-form-layout {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .reserve-panel .booking-options {
-        grid-template-columns: 1fr;
-        gap: 12px;
-    }
-
-    .reserve-panel .booking-option {
-        padding: 18px;
-    }
-
+    padding: 30px;
 }
 
 
 /* ==================================
-   予約案内のレイアウト変更
+   予約案内
 ================================== */
+
+.reservation-section {
+    width: 100%;
+    min-width: 0;
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
 
 .reservation-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    gap: 25px;
+    width: 100%;
+    gap: 20px;
 }
 
-/* 電話予約とLINE予約を横並び */
+.reserve-panel {
+    width: 100%;
+    min-width: 0;
+    padding: 25px;
+}
 
 .reserve-panel .booking-options {
     display: grid;
@@ -696,114 +645,150 @@ html body footer,html body footer.wrap,html body footer .wrap{background:#EEE9E1
 }
 
 .reserve-panel .booking-option {
+    min-width: 0;
     padding: 20px;
 }
 
-/* カレンダーを横幅いっぱいに */
+
+/* ==================================
+   LINE予約フォームの外枠
+================================== */
 
 .booking-calendar-area {
+    grid-column: auto;
     width: 100%;
-    max-width: none;
+    max-width: 100%;
+    min-width: 0;
     margin: 0;
 }
 
-/* 予約フォーム内を左右に分ける */
+.booking-calendar-area .line-details {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.booking-calendar-area .card {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+    border: none;
+    box-shadow: none;
+}
+
+.calendar-title {
+    font-size: 20px;
+    font-weight: normal;
+    color: #534738;
+    margin: 0 0 15px;
+}
+
+
+/* ==================================
+   予約フォーム内の左右配置
+================================== */
 
 .booking-form-layout {
     display: grid;
-    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-    gap: 35px;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 25px;
+    width: 100%;
+    min-width: 0;
     align-items: start;
 }
 
 .booking-form-info,
 .booking-form-dates {
-    min-width: 0;
-}
-
-/* ご予約について */
-
-.booking-notice {
-    background: #f2efeb;
-    border-radius: 6px;
-    padding: 18px;
-    margin-top: 25px;
-}
-
-/* LINE送信ボタン */
-
-.booking-calendar-area .actions {
-    margin-top: 25px;
-    text-align: center;
-}
-
-.booking-calendar-area .actions .btn {
     width: 100%;
-    max-width: 420px;
-}
-
-/* スマートフォン対応 */
-
-@media (max-width: 800px) {
-
-    .booking-form-layout {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .reserve-panel .booking-options {
-        grid-template-columns: 1fr;
-        gap: 12px;
-    }
-
-    .reserve-panel .booking-option {
-        padding: 18px;
-    }
-
-}
-/* 予約フォームのはみ出し防止 */
-
-.reservation-section *,
-.booking-calendar-area * {
-    box-sizing: border-box;
-}
-
-.reservation-layout,
-.booking-form-layout,
-.booking-form-info,
-.booking-form-dates,
-.booking-calendar-area,
-.booking-calendar-area .line-details,
-.booking-calendar-area .card {
     min-width: 0;
     max-width: 100%;
 }
 
-/* カレンダーの横幅を調整 */
+.booking-form-dates#dates {
+    margin: 15px 0 0;
+}
+
+.booking-calendar-area .field {
+    min-width: 0;
+    margin: 15px 0;
+}
+
+.booking-calendar-area input,
+.booking-calendar-area select {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+
+/* ==================================
+   カレンダー
+================================== */
 
 .booking-calendar-area .calendar {
     display: grid;
     grid-template-columns: repeat(7, minmax(0, 1fr));
     gap: 5px;
     width: 100%;
+    min-width: 0;
 }
 
 .booking-calendar-area .calendar button {
     width: 100%;
     min-width: 0;
+    max-width: 100%;
     padding: 8px 2px;
+    font-size: 14px;
 }
 
-/* 入力欄のはみ出し防止 */
+.booking-calendar-area .calendar button small {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
 
-.booking-calendar-area input,
-.booking-calendar-area select {
+.booking-calendar-area .cal-head {
     width: 100%;
     min-width: 0;
-    max-width: 100%;
 }
 
-/* LINE送信ボタン */
+.booking-calendar-area .chosen-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto !important;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+}
+
+.booking-calendar-area .chosen-row strong {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* ==================================
+   ご予約について
+================================== */
+
+.booking-notice {
+    background: #f2efeb;
+    border-radius: 6px;
+    padding: 18px;
+    margin-top: 20px;
+    overflow-wrap: anywhere;
+}
+
+
+/* ==================================
+   LINE送信ボタン
+   現在のデザインを維持
+================================== */
 
 .booking-calendar-area .actions {
     display: flex;
@@ -812,7 +797,7 @@ html body footer,html body footer.wrap,html body footer .wrap{background:#EEE9E1
     margin-top: 25px;
 }
 
-#form #line {
+#form .actions #line {
     display: block;
     width: 100%;
     max-width: none;
@@ -828,22 +813,72 @@ html body footer,html body footer.wrap,html body footer .wrap{background:#EEE9E1
     cursor: pointer;
 }
 
-/* スマートフォン対応 */
+
+/* ==================================
+   スマートフォン対応
+================================== */
 
 @media (max-width: 800px) {
 
+    .hours-reserve-layout,
+    .reservation-section {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .hours-panel {
+        padding: 20px 10px;
+    }
+
+    .hours-panel .hours-table {
+        table-layout: fixed;
+        font-size: 11px;
+    }
+
+    .hours-table th:first-child {
+        width: 34%;
+        min-width: 0;
+    }
+
+    .hours-table th,
+    .hours-table td {
+        padding: 10px 2px;
+        overflow-wrap: anywhere;
+    }
+
+    .reserve-panel {
+        padding: 15px;
+    }
+
+    .reserve-panel .booking-options {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .booking-calendar-area .line-details {
+        padding: 15px;
+    }
+
     .booking-form-layout {
         grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
     }
 
     .booking-calendar-area .calendar {
         gap: 3px;
     }
 
-    .chosen-row {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
+    .booking-calendar-area .calendar button {
+        font-size: 13px;
+        padding: 6px 1px;
+    }
+
+    .booking-calendar-area .chosen-row {
+        grid-template-columns: minmax(0, 1fr) auto !important;
+    }
+
+    .booking-calendar-area .chosen-row strong {
+        grid-column: 1 / -1;
     }
 
 }
