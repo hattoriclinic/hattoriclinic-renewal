@@ -389,3 +389,19 @@ html body footer,html body footer.wrap,html body footer .wrap{background:#EEE9E1
 
 }
 
+/* 電話予約とLINE予約のボタンの色を統一 */
+
+#phone-book,
+.booking-option .line-book {
+    background-color: #8b7353 !important;
+    border-color: #8b7353 !important;
+    color: #ffffff !important;
+}
+
+/* マウスを乗せたときの色も統一 */
+
+#phone-book:hover,
+.booking-option .line-book:hover {
+    background-color: #756044 !important;
+    border-color: #756044 !important;
+}
