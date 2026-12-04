@@ -323,6 +323,69 @@ html body footer,html body footer.wrap,html body footer .wrap{background:#EEE9E1
     .reserve-panel .booking-options {
         grid-template-columns: 1fr;
     }
+ 
+
+}
+
+
+/* 診療時間・予約案内を箱で囲む */
+
+.hours-reserve-layout {
+    gap: 24px;
+    align-items: stretch;
+}
+
+.hours-panel,
+.reserve-panel {
+    background: #ffffff;
+    border: 1px solid #ddd4c6;
+    border-radius: 8px;
+    padding: 30px 25px;
+    min-width: 0;
+}
+
+/* 電話予約・LINE予約を縦並びにする */
+
+.reserve-panel .booking-options {
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+/* アクセスを箱で囲む */
+
+.access-section {
+    background: transparent;
+    padding: 0 26px 50px;
+}
+
+.access-section .wrap {
+    background: #ffffff;
+    border: 1px solid #ddd4c6;
+    border-radius: 8px;
+    padding: 30px;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 800px) {
+
+    .hours-reserve-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .hours-panel,
+    .reserve-panel {
+        padding: 22px 16px;
+    }
+
+    .access-section {
+        padding: 0 20px 35px;
+    }
+
+    .access-section .wrap {
+        padding: 22px 16px;
+    }
 
 }
 
