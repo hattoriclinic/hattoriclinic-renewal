@@ -101,6 +101,49 @@ html body footer, html body footer.wrap, html body footer .wrap{background:#D8C9
 /* Light white veil on the slideshow only; original photos remain intact. */
 .slider-stage::after{content:"";position:absolute;inset:0;background:rgba(255,255,255,.16);pointer-events:none;z-index:1}
 .slider-content{padding-bottom:48px}
+
+
+
+/* アクセス・Googleマップ */
+
+.access-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.access-wrap iframe {
+    width: 100%;
+    height: 250px;
+    border: none;
+    border-radius: 6px;
+}
+
+.access-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.access-item {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5ded4;
+}
+
+.access-item span {
+    color: #8b7353;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.access-item p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
 @media(max-width:780px){.slider-content{padding-bottom:30px}}
 
 html body footer,html body footer.wrap,html body footer .wrap{background:#EEE9E1!important;color:#534738!important;border-top:1px solid #D9CDBB;}html body footer strong,html body footer p,html body footer small{color:#534738!important;}html body footer a{color:#756044!important;}html body footer{padding:30px 26px 60px;}html body footer .inner{max-width:1120px;}html body footer p{margin:9px 0;}@media(max-width:800px){html body footer{padding-bottom:85px;}}
