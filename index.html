@@ -661,55 +661,79 @@
     </div>
 
 
-    <!-- LINE予約カレンダー -->
-
-    <div class="booking-calendar-area">
-
-        <details class="line-details" id="line-details"　open>
-
-            <summary>
-                <span>LINE予約希望フォーム</span>
-            </summary>
-
-            <p class="note">
     
-                ご希望の日時を第3希望までお選びください。<br>
-   
-                ※同じ日付で異なる時間帯も選択できます。
+<!-- LINE予約カレンダー -->
 
-            </p>
+<div class="booking-calendar-area">
 
-            <form class="card" id="form">
+    <div class="line-details" id="line-details">
 
-                <div class="field">
+        <h3 class="calendar-title">
+            LINE予約希望フォーム
+        </h3>
 
-                    <label for="name">
-                        お名前
-                    </label>
+        <form class="card" id="form">
 
-                    <input
-                        id="name"
-                        autocomplete="off"
-                        maxlength="80"
-                        placeholder="例：山田 花子"
-                        required>
+            <div class="booking-form-layout">
+
+                <!-- 左側：患者さまの情報 -->
+
+                <div class="booking-form-info">
+
+                    <div class="field">
+
+                        <label for="name">
+                            お名前
+                        </label>
+
+                        <input
+                            id="name"
+                            autocomplete="off"
+                            maxlength="80"
+                            placeholder="例：山田 花子"
+                            required>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="visit">
+                            診療区分
+                        </label>
+
+                        <select id="visit">
+
+                            <option>初診</option>
+
+                            <option>再診</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- ご予約について -->
+
+                    <div class="booking-notice">
+
+                        <h4>ⓘ ご予約について</h4>
+
+                        <p>
+                            当院にて空き状況を確認し、
+                            ご予約についてご連絡いたします。<br>
+                            当院からのご連絡をもって、
+                            ご予約確定となります。
+                        </p>
+
+                    </div>
 
                 </div>
 
 
-                <div class="field">
+                <!-- 右側：カレンダー -->
 
-                    <label for="visit">診療区分</label>
-
-                    <select id="visit">
-                        <option>初診</option>
-                        <option>再診</option>
-                    </select>
-
-                </div>
-
-
-                <div id="dates">
+                <div class="booking-form-dates" id="dates">
 
                     <div class="cal-head">
 
@@ -734,50 +758,48 @@
 
                     </div>
 
+
                     <div class="calendar" id="calendar"></div>
 
+
                     <p class="note">
-                        
+                        ご希望の日時を第3希望までお選びください。<br>
+                        ※同じ日付で異なる時間帯も選択できます。
+                    </p>
+
+
                     <div id="chosen-dates"></div>
 
                 </div>
 
-
-                <div class="actions">
-
-                    <button
-                        class="btn"
-                        id="line"
-                        type="button">
-
-                        LINEで予約希望を送る
-
-                    </button>
-
-                </div>
-
-                <div class="booking-notice">
-
-   
-                    <h4>ⓘ ご予約について</h4>
-
-   
-                    <p>
-      
-                        当院にて空き状況を確認し、ご予約についてご連絡いたします。<br>
-       
-                        当院からのご連絡をもって、ご予約確定となります。
-    
-                    </p>
+            </div>
 
 
-                </div>
+            <!-- LINE送信ボタン -->
 
-            </form>
+            <div class="actions">
 
-        </details>
+                <button
+                    class="btn"
+                    id="line"
+                    type="button">
+
+                    LINEで予約希望を送る
+
+                </button>
+
+            </div>
+
+
+            <p class="status" id="status" role="status"></p>
+
+        </form>
 
     </div>
+
+</div>
+
+</div>
 
 </section>
 
