@@ -449,3 +449,13 @@ html body footer,html body footer.wrap,html body footer .wrap{background:#EEE9E1
     }
 
 }
+
+/* スマホ版のメニュー内の予約ボタンを非表示 */
+
+@media (max-width: 800px) {
+
+    #links a[href="#reserve"] {
+        display: none;
+    }
+
+}
