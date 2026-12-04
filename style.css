@@ -761,3 +761,89 @@ html body footer,html body footer.wrap,html body footer .wrap{background:#EEE9E1
     }
 
 }
+/* 予約フォームのはみ出し防止 */
+
+.reservation-section *,
+.booking-calendar-area * {
+    box-sizing: border-box;
+}
+
+.reservation-layout,
+.booking-form-layout,
+.booking-form-info,
+.booking-form-dates,
+.booking-calendar-area,
+.booking-calendar-area .line-details,
+.booking-calendar-area .card {
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* カレンダーの横幅を調整 */
+
+.booking-calendar-area .calendar {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 5px;
+    width: 100%;
+}
+
+.booking-calendar-area .calendar button {
+    width: 100%;
+    min-width: 0;
+    padding: 8px 2px;
+}
+
+/* 入力欄のはみ出し防止 */
+
+.booking-calendar-area input,
+.booking-calendar-area select {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* LINE送信ボタン */
+
+.booking-calendar-area .actions {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 25px;
+}
+
+#form #line {
+    display: block;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    padding: 16px 12px;
+    background: #8b7353;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    text-align: center;
+    white-space: normal;
+    cursor: pointer;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 800px) {
+
+    .booking-form-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .booking-calendar-area .calendar {
+        gap: 3px;
+    }
+
+    .chosen-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+}
