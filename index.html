@@ -454,344 +454,348 @@
 
         <!-- 診療時間・アクセス -->
 
-        <section class="wrap two" id="hours">
+        
+<!-- 診療時間・予約案内 -->
 
-            <!-- 診療時間 -->
+<section class="wrap hours-reserve-layout" id="hours">
 
-            <div>
+    <!-- 左側：診療時間 -->
 
-                <h2 class="section-title">
-                    <small>HOURS</small>
-                    診療時間
-                </h2>
+    <div class="hours-panel">
 
-                <table class="hours-table">
+        <h2 class="section-title">
+            <small>HOURS</small>
+            診療時間
+        </h2>
 
-                    <thead>
+        <table class="hours-table">
 
-                        <tr>
-                            <th scope="col">診療時間</th>
-                            <th>月</th>
-                            <th>火</th>
-                            <th>水</th>
-                            <th>木</th>
-                            <th>金</th>
-                            <th>土</th>
-                            <th>日</th>
-                        </tr>
+            <thead>
+                <tr>
+                    <th scope="col">診療時間</th>
+                    <th>月</th>
+                    <th>火</th>
+                    <th>水</th>
+                    <th>木</th>
+                    <th>金</th>
+                    <th>土</th>
+                    <th>日</th>
+                </tr>
+            </thead>
 
-                    </thead>
+            <tbody>
 
-                    <tbody>
+                <tr>
+                    <th scope="row">
+                        9:00〜12:30<br>
+                        <small>受付12時まで</small>
+                    </th>
 
-                        <!-- 午前の診療時間 -->
+                    <td>●</td>
+                    <td>●</td>
+                    <td>●</td>
+                    <td>●</td>
+                    <td>●</td>
+                    <td>●</td>
+                    <td>－</td>
+                </tr>
 
-                        <tr>
+                <tr>
+                    <th scope="row">
+                        16:00〜19:30<br>
+                        <small>受付19時まで</small>
+                    </th>
 
-                            <th scope="row">
-                                9:00〜12:30<br>
-                                <small>受付12時まで</small>
-                            </th>
+                    <td>●</td>
+                    <td>●<sup>※</sup></td>
+                    <td>－</td>
+                    <td>●</td>
+                    <td>●<sup>※</sup></td>
+                    <td>－</td>
+                    <td>－</td>
+                </tr>
 
-                            <td>●</td>
-                            <td>●</td>
-                            <td>●</td>
-                            <td>●</td>
-                            <td>●</td>
-                            <td>●</td>
-                            <td>－</td>
+            </tbody>
 
-                        </tr>
+        </table>
 
+        <p class="note">
+            ※火曜日・金曜日の午後は16:30から診療を開始いたします。
+        </p>
 
-                        <!-- 午後の診療時間 -->
-
-                        <tr>
-
-                            <th scope="row">
-                                16:00〜19:30<br>
-                                <small>受付19時まで</small>
-                            </th>
-
-                            <td>●</td>
-                            <td>●<sup>※</sup></td>
-                            <td>－</td>
-                            <td>●</td>
-                            <td>●<sup>※</sup></td>
-                            <td>－</td>
-                            <td>－</td>
-
-                        </tr>
-
-                    </tbody>
-
-                </table>
-
-                <p class="note">
-                    ※火曜日・金曜日の午後は16:30から診療を開始いたします。
-                </p>
-
-            </div>
+    </div>
 
 
-            <!-- アクセス -->
+    <!-- 右側：ご予約の案内 -->
 
-            <div>
+    <div class="reserve-panel" id="reserve">
 
-                <h2 class="section-title">
-                    <small>ACCESS</small>
-                    アクセス
-                </h2>
+        <h2 class="section-title">
+            <small>RESERVATION</small>
+            ご予約のご案内
+        </h2>
 
-                <p>
-                    医院の住所・最寄り駅・駐車場案内を掲載するスペースです。
-                </p>
+        <p>
+            お電話またはLINEにて、ご予約いただけます。
+        </p>
 
-                <p class="note">
-                    住所・電話番号は正式な情報を確認後に設定します。
-                </p>
+        <div class="booking-options">
 
-            </div>
+            <!-- 電話予約 -->
 
-        </section>
+            <article class="booking-option">
 
+                <svg
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    viewBox="0 0 24 24">
 
-        <!-- ご予約のご案内 -->
+                    <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19 19 0 0 1-8.3-3 19 19 0 0 1-6-6A19 19 0 0 1 2.5 4.5 2 2 0 0 1 4.5 2.3h3a2 2 0 0 1 2 1.7l.7 3a2 2 0 0 1-.5 2.1L8.4 10.4a16 16 0 0 0 5.2 5.2l1.3-1.3a2 2 0 0 1 2.1-.5l3 .7a2 2 0 0 1 2 2.4z">
+                    </path>
 
-        <section class="soft" id="reserve">
+                </svg>
 
-            <div class="wrap reservation">
+                <h3>お電話でのご予約</h3>
 
-                <h2 class="section-title">
-                    <small>RESERVATION</small>
-                    ご予約のご案内
-                </h2>
+                <p>診療時間内にお電話ください。</p>
 
-                <p>
-                    お電話またはLINEにて、ご予約いただけます。
-                </p>
+                <button
+                    class="btn secondary"
+                    id="phone-book"
+                    type="button">
 
-                <div class="booking-options">
+                    電話番号は準備中
 
+                </button>
 
-                    <!-- 電話予約 -->
-
-                    <article class="booking-option">
-
-                        <svg
-                            aria-hidden="true"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="1.5"
-                            viewBox="0 0 24 24">
-
-                            <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19 19 0 0 1-8.3-3 19 19 0 0 1-6-6A19 19 0 0 1 2.5 4.5 2 2 0 0 1 4.5 2.3h3a2 2 0 0 1 2 1.7l.7 3a2 2 0 0 1-.5 2.1L8.4 10.4a16 16 0 0 0 5.2 5.2l1.3-1.3a2 2 0 0 1 2.1-.5l3 .7a2 2 0 0 1 2 2.4z"></path>
-
-                        </svg>
-
-                        <h3>お電話でのご予約</h3>
-
-                        <p>
-                            診療時間内にお電話ください。
-                        </p>
-
-                        <button
-                            class="btn secondary"
-                            id="phone-book"
-                            type="button">
-
-                            電話番号は準備中
-
-                        </button>
-
-                    </article>
+            </article>
 
 
-                    <!-- LINE予約 -->
+            <!-- LINE予約 -->
 
-                    <article class="booking-option">
+            <article class="booking-option">
 
-                        <svg
-                            aria-hidden="true"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="1.5"
-                            viewBox="0 0 24 24">
+                <svg
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    viewBox="0 0 24 24">
 
-                            <path d="M21 11c0 5-5 8-10 8l-4 3v-4c-3-1-5-4-5-7 0-5 4-8 9.5-8S21 6 21 11z"></path>
+                    <path d="M21 11c0 5-5 8-10 8l-4 3v-4c-3-1-5-4-5-7 0-5 4-8 9.5-8S21 6 21 11z">
+                    </path>
 
-                            <path d="M7 11h10"></path>
+                    <path d="M7 11h10"></path>
 
-                        </svg>
+                </svg>
 
-                        <h3>LINEでのご予約</h3>
+                <h3>LINEでのご予約</h3>
 
-                        <p>
-                            ご希望の日時をLINEでお知らせください。
-                        </p>
+                <p>ご希望の日時をLINEでお知らせください。</p>
 
-                        <a
-                            class="btn line-book"
-                            href="#line-details"
-                            onclick="document.getElementById('line-details').open=true">
+                <a
+                    class="btn line-book"
+                    href="#line-details"
+                    onclick="document.getElementById('line-details').open=true">
 
-                            LINE予約へ　→
+                    LINE予約へ →
 
-                        </a>
+                </a>
 
-                    </article>
+            </article>
+
+        </div>
+
+        <p class="note" id="phone-status" role="status"></p>
+
+    </div>
+
+
+    <!-- LINE予約カレンダー -->
+
+    <div class="booking-calendar-area">
+
+        <details class="line-details" id="line-details">
+
+            <summary>
+                <span>LINE予約希望フォーム</span>
+            </summary>
+
+            <p>
+                カレンダーからご希望の日付と時間をお選びください。
+            </p>
+
+            <form class="card" id="form">
+
+                <div class="field">
+
+                    <label for="name">
+                        お名前（試作では架空の名前を入力）
+                    </label>
+
+                    <input
+                        id="name"
+                        autocomplete="off"
+                        maxlength="80"
+                        placeholder="例：山田 花子"
+                        required>
 
                 </div>
 
 
-                <p
-                    class="note"
-                    id="phone-status"
-                    role="status">
-                </p>
+                <div class="field">
+
+                    <label for="visit">診療区分</label>
+
+                    <select id="visit">
+                        <option>初診</option>
+                        <option>再診</option>
+                    </select>
+
+                </div>
 
 
-                <!-- LINE予約フォーム -->
+                <div id="dates">
 
-                <details class="line-details" id="line-details">
+                    <div class="cal-head">
 
-                    <summary>
-                        <span>LINE予約希望フォーム</span>
-                    </summary>
+                        <button
+                            aria-label="前の月"
+                            id="prev-month"
+                            type="button">
+                            ‹
+                        </button>
 
-                    <p>
-                        カレンダーからご希望の日付と時間（原則20分間隔、火曜午後・水曜は30分間隔）をお選びください。
+                        <strong
+                            aria-live="polite"
+                            id="cal-month">
+                        </strong>
+
+                        <button
+                            aria-label="次の月"
+                            id="next-month"
+                            type="button">
+                            ›
+                        </button>
+
+                    </div>
+
+                    <div class="calendar" id="calendar"></div>
+
+                    <p class="note">
+                        日付を押すと第1〜第3希望に追加されます。
+                        各希望の時間を20分間隔
+                        （火曜午後・水曜は30分間隔）で
+                        選択してください。
+                        同じ日も選べます。
                     </p>
 
+                    <div id="chosen-dates"></div>
 
-                    <form class="card" id="form">
-
-
-                        <!-- お名前 -->
-
-                        <div class="field">
-
-                            <label for="name">
-                                お名前（試作では架空の名前を入力）
-                            </label>
-
-                            <input
-                                id="name"
-                                autocomplete="off"
-                                maxlength="80"
-                                placeholder="例：山田 花子"
-                                required>
-
-                        </div>
+                </div>
 
 
-                        <!-- 初診・再診 -->
+                <div class="actions">
 
-                        <div class="field">
+                    <button
+                        class="btn"
+                        id="line"
+                        type="button">
 
-                            <label for="visit">
-                                診療区分
-                            </label>
+                        LINEで予約希望を送る
 
-                            <select id="visit">
+                    </button>
 
-                                <option>初診</option>
+                </div>
 
-                                <option>再診</option>
+                <p class="status" id="status" role="status"></p>
 
-                            </select>
+                <p class="note">
+                    カレンダーは希望日選択用です。
+                    空き状況とは連動していません。
+                    医院からの確定連絡をもって予約が成立します。
+                </p>
 
-                        </div>
+            </form>
 
+        </details>
 
-                        <!-- 予約カレンダー -->
+    </div>
 
-                        <div id="dates">
-
-                            <div class="cal-head">
-
-                                <button
-                                    aria-label="前の月"
-                                    id="prev-month"
-                                    type="button">
-
-                                    ‹
-
-                                </button>
-
-                                <strong
-                                    aria-live="polite"
-                                    id="cal-month">
-                                </strong>
-
-                                <button
-                                    aria-label="次の月"
-                                    id="next-month"
-                                    type="button">
-
-                                    ›
-
-                                </button>
-
-                            </div>
-
-                            <div class="calendar" id="calendar"></div>
-
-                            <p class="note">
-
-                                日付を押すと第1〜第3希望に追加されます。
-
-                                各希望の時間を20分間隔（火曜午後・水曜は30分間隔）で選択してください。
-
-                                同じ日も選べます。
-
-                                取り消す場合は各希望の「削除」を押してください。
-
-                            </p>
-
-                            <div id="chosen-dates"></div>
-
-                        </div>
+</section>
 
 
-                        <!-- LINE送信ボタン -->
+<!-- アクセス -->
 
-                        <div class="actions">
+<section class="access-section" id="access">
 
-                            <button
-                                class="btn"
-                                id="line"
-                                type="button">
+    <div class="wrap">
 
-                                LINEで予約希望を送る
+        <h2 class="section-title">
+            <small>ACCESS</small>
+            アクセス
+        </h2>
 
-                            </button>
+        <div class="access-wrap">
 
-                        </div>
+            <!-- 左側：Googleマップ -->
+
+            <iframe
+                src="ここに以前のGoogleマップのURLを入れる"
+                loading="lazy"
+                title="医院の所在地"
+                allowfullscreen>
+            </iframe>
 
 
-                        <p
-                            class="status"
-                            id="status"
-                            role="status">
-                        </p>
+            <!-- 右側：医院の情報 -->
 
-                        <p class="note">
+            <div class="access-info">
 
-                            カレンダーは希望日選択用です。
-                            空き状況とは連動していません。
-                            医院からの確定連絡をもって予約が成立します。
+                <div class="access-item">
 
-                        </p>
+                    <span>住所</span>
 
-                    </form>
+                    <p>
+                        〒000-0000<br>
+                        大阪市〇〇
+                    </p>
 
-                </details>
+                </div>
+
+
+                <div class="access-item">
+
+                    <span>最寄駅</span>
+
+                    <p>
+                        バス停<br>
+                        駅前から徒歩約2分
+                    </p>
+
+                </div>
+
+
+                <div class="access-item">
+
+                    <span>駐車場</span>
+
+                    <p>あり</p>
+
+                </div>
 
             </div>
 
-        </section>
+        </div>
 
+    </div>
+
+</section>
+
+
+    
     </main>
 
 
