@@ -882,3 +882,107 @@ html body footer,html body footer.wrap,html body footer .wrap{background:#EEE9E1
     }
 
 }
+/* LINE予約のご利用方法 */
+
+.line-reservation-guide {
+    background: #F2EFEB;
+    border: 1px solid #E0D8CE;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 28px;
+    color: #594B3D;
+    box-sizing: border-box;
+}
+
+.line-reservation-guide h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 24px;
+    color: #594B3D;
+}
+
+.line-guide-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.line-step-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #8B7353;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.line-step-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.line-step-content p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.line-step-content small {
+    display: block;
+    margin-top: 4px;
+    color: #81766B;
+    font-size: 12px;
+}
+
+.line-friend-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 13px 16px;
+    margin-top: 12px;
+    box-sizing: border-box;
+    background: #06C755;
+    color: #FFFFFF !important;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.line-friend-button:hover {
+    background: #05B34C;
+}
+
+.line-guide-notice {
+    border-top: 1px solid #D6CDC1;
+    padding-top: 14px;
+    margin-top: 20px;
+}
+
+.line-guide-notice p {
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 4px 0;
+}
+
+@media (max-width: 600px) {
+    .line-reservation-guide {
+        padding: 18px;
+    }
+
+    .line-reservation-guide h3 {
+        font-size: 18px;
+    }
+
+    .line-step-content p {
+        font-size: 14px;
+    }
+}
