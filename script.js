@@ -71,7 +71,11 @@ document.querySelector('#line').onclick = async () => {
     );
 
     if (proceed) {
-        location.href = LINE_URL;
+        location.href =
+  
+            "https://line.me/R/share?text=" +
+  
+            encodeURIComponent(message);
     }
 };
 document.querySelector('#menu').onclick=()=>{let open=document.querySelector('#links').classList.toggle('open');document.querySelector('#menu').setAttribute('aria-expanded',open)};document.querySelectorAll('#links a').forEach(a=>a.onclick=()=>{document.querySelector('#links').classList.remove('open');document.querySelector('#menu').setAttribute('aria-expanded','false')});render();
