@@ -1,6 +1,6 @@
 // 電話番号・LINE URL（未設定のままでは予約できません）
 const PHONE_NUMBER = '';
-const LINE_URL = '';
+const LINE_URL = 'https://works.do/5Gz0VVp';
 // 曜日：日=0、月=1、火=2、水=3、木=4、金=5、土=6
 // 開始時刻・最終受付時刻（0時からの分数）・予約間隔（分）
 const BOOKING_HOURS = {
