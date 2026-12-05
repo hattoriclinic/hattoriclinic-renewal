@@ -82,3 +82,13 @@ document.querySelector('#menu').onclick=()=>{let open=document.querySelector('#l
 
 ;
 (()=>{const root=document.querySelector('.clinic-slider'),slides=[...root.querySelectorAll('.clinic-slide')];let current=0,timer,stopped=matchMedia('(prefers-reduced-motion: reduce)').matches;function show(i){current=(i+slides.length)%slides.length;slides.forEach((e,j)=>{e.classList.toggle('active',j===current);e.setAttribute('aria-hidden',String(j!==current))})}function restart(){clearInterval(timer);if(!stopped)timer=setInterval(()=>show(current+1),5000)}restart()})();
+
+
+// LINE友だち追加ボタン
+
+const lineFriendButton =
+    document.querySelector('#line-add-friend');
+
+if (lineFriendButton && LINE_URL) {
+    lineFriendButton.href = LINE_URL;
+}
