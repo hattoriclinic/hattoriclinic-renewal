@@ -52,38 +52,53 @@ document.querySelector('#line').onclick = async () => {
         ...picks.map((p, i) =>
             '第' + (i + 1) + '希望：' +
             p.date.replaceAll('-', '/') + ' ' + p.time
-        ),
-        '',
-        'よろしくお願いいたします。'
+        )
     ].join('\n');
 
-    try {
-        await navigator.clipboard.writeText(message);
-    } catch (error) {
-        window.prompt(
-            '以下の予約内容をコピーしてください。',
-            message
-        );
-    }
-
-    const proceed = window.confirm(
-        'LINEのトーク画面で予約内容を貼り付けて、送信してください。'
-    );
-
-    if (proceed) {
-        location.href =
-  
-            "https://line.me/R/share?text=" +
-  
-            encodeURIComponent(message);
-    }
+    location.href =
+        "https://line.me/R/share?text=" +
+        encodeURIComponent(message);
 };
-document.querySelector('#menu').onclick=()=>{let open=document.querySelector('#links').classList.toggle('open');document.querySelector('#menu').setAttribute('aria-expanded',open)};document.querySelectorAll('#links a').forEach(a=>a.onclick=()=>{document.querySelector('#links').classList.remove('open');document.querySelector('#menu').setAttribute('aria-expanded','false')});render();
 
-;
-(()=>{const root=document.querySelector('.clinic-slider'),slides=[...root.querySelectorAll('.clinic-slide')];let current=0,timer,stopped=matchMedia('(prefers-reduced-motion: reduce)').matches;function show(i){current=(i+slides.length)%slides.length;slides.forEach((e,j)=>{e.classList.toggle('active',j===current);e.setAttribute('aria-hidden',String(j!==current))})}function restart(){clearInterval(timer);if(!stopped)timer=setInterval(()=>show(current+1),5000)}restart()})();
+document.querySelector('#menu').onclick = () => {
+    let open = document.querySelector('#links').classList.toggle('open');
+    document.querySelector('#menu').setAttribute('aria-expanded', open);
+};
 
+document.querySelectorAll('#links a').forEach(a => a.onclick = () => {
+    document.querySelector('#links').classList.remove('open');
+    document.querySelector('#menu').setAttribute('aria-expanded', 'false');
+});
 
+render();
+
+(() => {
+    const root = document.querySelector('.clinic-slider');
+    const slides = [...root.querySelectorAll('.clinic-slide')];
+
+    let current = 0;
+    let timer;
+    let stopped = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function show(i) {
+        current = (i + slides.length) % slides.length;
+
+        slides.forEach((e, j) => {
+            e.classList.toggle('active', j === current);
+            e.setAttribute('aria-hidden', String(j !== current));
+        });
+    }
+
+    function restart() {
+        clearInterval(timer);
+
+        if (!stopped) {
+            timer = setInterval(() => show(current + 1), 5000);
+        }
+    }
+
+    restart();
+})();
 // LINE友だち追加ボタン
 
 const lineFriendButton =
